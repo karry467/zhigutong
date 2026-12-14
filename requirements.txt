@@ -1,0 +1,5 @@
+PySide6>=6.6.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+# Optional: enable live A-share spot data via AkShare (APP_MODE=live)
+akshare>=1.14.0
